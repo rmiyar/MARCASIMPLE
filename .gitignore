@@ -1,0 +1,63 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Entorno virtual
+# =========================
+venv/
+.env
+.env.*
+
+# =========================
+# Django
+# =========================
+*.log
+db.sqlite3
+media/
+staticfiles/
+
+# =========================
+# Archivos estáticos compilados
+# =========================
+static/
+static_root/
+
+# =========================
+# Migraciones (opcional)
+# =========================
+# Descomenta si NO quieres versionar migraciones
+# */migrations/
+# !*/migrations/__init__.py
+
+# =========================
+# Tests / coverage
+# =========================
+htmlcov/
+.coverage
+.coverage.*
+.pytest_cache/
+
+# =========================
+# IDEs / Editors
+# =========================
+.vscode/
+.idea/
+*.swp
+
+# =========================
+# Sistema operativo
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Node / Frontend (si luego agregas)
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
